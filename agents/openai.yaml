@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 372"
+  short_description: "颤笔地平线：用颤笔单线和暖调粉彩，把照片主体画成起伏地平线上的稚拙小形"
+  default_prompt: "Use $xxd-panel-372 to turn my photo into Trembling-Line Horizon artwork."

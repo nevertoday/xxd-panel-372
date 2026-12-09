@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 372｜Trembling-Line Horizon: keeps the photograph and distils its main action and broad shapes into tiny naive figures on a warm white ground with one trembling ink line, ground-filled bodies, scattered dots and dry-brush glazing, no shading. An undulating trembling line below the middle peaks at the right third, dividing an open upper field from a deeper pastel lower field with a small left counterweight; low-contrast warm pastels shift with the photo while ink stays the only dark, leaving vast undecorated space. Same-pen lettering adds an upper-right title with one English word and a two-line short poem below, no musings, simplified characters if Chinese. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-372 or asks for a trembling-line picture-book drawing, pastel horizon or short-poem poster from a photo.",
+  "short_description": "颤笔地平线：用颤笔单线和暖调粉彩，把照片主体画成起伏地平线上的稚拙小形",
+  "zh-CN": {
+    "name": "颤笔地平线",
+    "tagline": "用颤笔单线和暖调粉彩，把照片主体画成起伏地平线上的稚拙小形。",
+    "look": "上半留着原照片真实的摄影风貌；下半在明亮的暖白底上，把照片里主要的动作和大形提炼成极简线描绘本里的稚拙小形。画面只用颤笔单线、底色填身、碎点散笔和干擦罩染，主体仅凭一根抖动墨线显形、不施明暗，一条起伏的颤线横分出上空下实；色相随原照片变化，整体收在高明度、弱对比的邻近暖调粉彩里，线下比线上深一档，墨线是唯一的重色，带着温热、恬淡欢喜的气息。起伏线落在中线略下方构成水平二分骨架，最高点压在靠右的三分处，左侧放一个小形作对角配重；主体只是画里一小点，四周大片留白远多于画面、不碰任何一边，天头留白连成整片，空白处不添任何装饰。右上角写着取自照片具体物件、动作或地点的小标题，旁边并一个英文小词，起伏线下方中央排着两行短诗，不写感悟；用中文时一律为简体，所有字都出自和画相同的同一支笔。",
+    "traits": [
+      "颤笔单线稚拙小形",
+      "起伏颤线水平二分",
+      "高明度暖调粉彩与干擦",
+      "墨线为唯一重色与大留白",
+      "同笔手写小标题与两行短诗"
+    ],
+    "good": [
+      "动作或姿态清楚的人与动物：拿气球或奔跑的人、草地上打哈欠的兔子、田野里跳起的朋友",
+      "大形好认的日常物件、食物与植物：举向天空的奶茶杯、草坪上的孤树、开满花的公园小路",
+      "带自然起伏或开阔地面的户外风景：夕阳下的山坡、白色沙滩、开阔的草地与田野"
+    ],
+    "poor": [
+      "需要保留精细五官、写实明暗或画满整张背景的需求，主体只收成不施明暗的一小点稚拙线形",
+      "想要深色底、高饱和撞色或冷峻高对比配色的需求，画面固定在弱对比的高明度暖调粉彩，墨线是唯一重色",
+      "想要工整矢量线、在空白处加满装饰贴纸，或配印刷字体与长段抒情感悟的需求"
+    ]
+  },
+  "en": {
+    "name": "Trembling-Line Horizon",
+    "tagline": "Turns your photo's subject into tiny naive figures along a trembling pastel horizon line.",
+    "look": "The upper half keeps the photograph in its true look, while the lower half turns the main action and broad shapes into naive little figures on a bright warm white ground in a minimal line-drawn picture-book style. Everything is drawn with a trembling single line, ground-filled bodies, scattered dot strokes and dry-brush glazing, so each subject appears through one wavering ink line with no shading, while a trembling undulating line divides an open upper field from a solid lower one; hues shift with the photo within a pale, low-contrast palette of analogous warm pastels, the lower field a step deeper and the ink line the only dark, carrying a warm, quietly joyful air. That undulating line rests just below the middle as a horizontal division, peaking on the right third while a small figure on the left acts as a diagonal counterweight; the subject stays a tiny speck inside far wider empty space, touching no edge, with an uninterrupted open top margin and nothing decorative added to the blank areas. At upper right sits a small title naming a specific object, action or place from the photo with one small English word beside it, and two lines of a short poem sit centred below the line without musings; all lettering comes from the same pen as the drawing, using simplified characters when written in Chinese.",
+    "traits": [
+      "Trembling-line naive tiny figures",
+      "Undulating horizontal split line",
+      "Pale warm pastels and dry brush",
+      "Ink as sole dark with vast open space",
+      "Same-pen title and two-line short poem"
+    ],
+    "good": [
+      "People or animals with a clear action or pose: someone with a balloon or running with a dog, a yawning rabbit on grass, friends jumping in a field",
+      "Everyday objects, drinks and plants with a simple broad shape: a held cup of milk tea, a lone tree on a meadow, a blossom-lined park path",
+      "Open outdoor scenes with gentle ground or horizon lines: sunlit hills, a white sandy beach, open meadows and fields"
+    ],
+    "poor": [
+      "Requests for detailed faces, realistic shading or a filled scene, since subjects shrink to tiny unshaded naive figures in wide empty space",
+      "Requests for dark grounds, bold saturated clashes or cool high-contrast palettes, since colours stay in pale low-contrast warm pastels with ink as the only dark",
+      "Requests for crisp mechanical lines, ornaments scattered in the blank space, printed typefaces or long sentimental reflections"
+    ]
+  },
+  "ja": {
+    "name": "ふるえ筆の地平線",
+    "tagline": "写真の主体を、ふるえ筆の単線と淡い暖色で起伏する地平線上の素朴な小さな形に描きます。",
+    "look": "上半分は元の写真のままの写実を残し、下半分は明るい暖白の地の上に、写真の主な動きと大きな形を素朴な小さな形へとまとめた極簡な線描絵本の挿絵にします。ふるえ筆の単線、地色での塗り、散らした点と乾いた筆のかすれ染めだけで、主体を揺れる一本の墨線のみで陰影なしに表し、波打つふるえ線で上を空け下を面として分け、色相は写真に寄り添わせつつ明るくコントラストの弱い暖色パステルに整え、線の下を一段深く、墨線だけを唯一の濃い色にして、温かく穏やかな喜びを伝えます。波打つ線は中央よりやや下で水平に画面を二分し、頂点を右寄りの三分割線に置いて左の小さな形で対角の釣り合いを取り、主体はほんの小さな点としてどの辺にも触れさせず、上部の余白をひと続きに広く残して空き地に飾りは加えません。右上には写真の中の具体的な物や動作、場所から取った小さな題と英語の一語を並べ、線の下の中央に感想を書かない短い二行の詩を置き、中国語を用いる場合は簡体字に統一し、文字はすべて絵と同じペンで書き上げます。",
+    "traits": [
+      "ふるえ筆単線の素朴な小形",
+      "波打つふるえ線の水平二分",
+      "明るい暖色パステルとかすれ染め",
+      "墨線のみの濃色と広い余白",
+      "同じペンの小題と二行の短い詩"
+    ],
+    "good": [
+      "動きや姿勢がはっきりした人や動物：風船を持つ人、犬と駆ける人、草の上であくびをするうさぎ、野原で跳ねる仲間",
+      "大きな形が見分けやすい日常の物・飲み物・植物：空へ掲げたミルクティー、草原の一本木、桜並木の小道",
+      "穏やかな起伏や広がりのある屋外の風景：日差しの丘、白い砂浜、開けた草地や田畑"
+    ],
+    "poor": [
+      "細かな顔立ちや写実的な明暗、背景まで描き込む仕上がりを求める場合（主体は陰影のないごく小さな素朴な線画にまとめます）",
+      "暗い地色、鮮やかな原色対比、冷たく強いコントラストを求める場合（明るく穏やかな暖色パステルで墨線のみを濃色に保ちます）",
+      "整ったベクター線、余白を埋める飾り、活字書体や長い感想文を入れたい場合"
+    ]
+  },
+  "ko": {
+    "name": "떨리는 지평선",
+    "tagline": "사진 속 주체를 떨리는 단선과 따뜻한 파스텔 톤으로 굽이치는 지평선 위의 소박한 작은 형체로 그려냅니다.",
+    "look": "위쪽은 원래 사진의 실제 모습을 그대로 남기고, 아래쪽은 밝고 따뜻한 흰 바탕 위에 사진 속 주요 동작과 큰 형태를 소박한 작은 형체로 간추린 간결한 선묘 그림책 일러스트로 풀어냅니다. 떨리는 단선과 바탕색 채우기, 흩뿌린 점 터치, 마른 붓질의 엷은 덧칠만 써서 명암 없이 흔들리는 먹선 하나로 주체를 드러내고, 굽이치는 떨림선이 위쪽 빈 공간과 아래쪽 채워진 면을 가로로 나누며, 색조는 사진에 따라 달라지되 밝고 대비가 약한 따뜻한 파스텔 톤을 유지해 선 아래를 한 단계 깊게 두고 먹선만을 유일한 짙은 색으로 삼아 온기 있고 잔잔한 기쁨을 전합니다. 굽이치는 선은 가운데보다 살짝 아래에서 수평 분할 뼈대를 이루고, 가장 높은 지점을 오른쪽 삼분선에 두며 왼쪽의 작은 형체로 대각선 균형을 맞추며, 주체는 그림 속 아주 작은 점에 머물러 어느 가장자리에도 닿지 않고 위쪽 여백을 넓게 한 덩어리로 비워 빈 곳에는 어떤 장식도 넣지 않습니다. 오른쪽 위에는 사진 속 구체적인 사물이나 동작, 장소에서 따온 작은 제목과 짧은 영어 단어 하나를 나란히 두고, 선 아래 가운데에는 감상을 적지 않은 짧은 두 줄 시를 놓으며, 중국어를 쓸 때는 모두 간체자로 통일하고 글씨도 그림과 같은 펜 하나로 적습니다.",
+    "traits": [
+      "떨리는 단선의 소박한 작은 형체",
+      "굽이치는 떨림선의 수평 분할",
+      "밝은 따뜻한 파스텔과 마른 붓질",
+      "유일한 짙은 먹선과 넓은 여백",
+      "같은 펜의 작은 제목과 두 줄 시"
+    ],
+    "good": [
+      "동작이나 자세가 분명한 사람과 동물: 풍선을 든 사람, 강아지와 달리는 사람, 풀밭에서 하품하는 토끼, 들판에서 뛰어오르는 친구들",
+      "큰 윤곽이 또렷한 일상 소품, 음료, 식물: 하늘로 들어 올린 밀크티, 초원의 외로운 나무, 벚꽃이 핀 공원 오솔길",
+      "완만한 굴곡이나 탁 트인 바닥이 있는 야외 풍경: 햇살 비치는 언덕, 하얀 모래사장, 넓은 잔디와 들판"
+    ],
+    "poor": [
+      "세밀한 얼굴 묘사, 사실적인 명암, 배경까지 꽉 채운 그림을 원하는 경우(주체는 명암 없는 아주 작은 소박한 선형으로 줄어듭니다)",
+      "어두운 바탕, 강한 원색 대비, 차갑고 선명한 고대비 배색을 원하는 경우(밝고 대비가 약한 따뜻한 파스텔 톤에 먹선만 유일한 짙은 색으로 둡니다)",
+      "매끈한 벡터 선, 빈 여백을 채우는 장식, 인쇄 서체나 긴 감상문을 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "أفق الخط المرتعش",
+    "tagline": "يحوّل عنصر صورتك إلى أشكال صغيرة ساذجة على خط أفق مرتعش بألوان باستيل دافئة.",
+    "look": "يحتفظ النصف العلوي بالصورة الفوتوغرافية على طبيعتها، بينما يختزل النصف السفلي الحركة الرئيسة والأشكال العريضة فيها إلى أشكال صغيرة ساذجة في رسم كتاب مصوّر خطي بالغ البساطة على أرضية بيضاء دافئة عالية الإشراق. يُنفَّذ الرسم بخط واحد مرتعش وتعبئة بلون الأرضية ونقط متناثرة وتلوين جاف خفيف، فيظهر العنصر بخط حبر مهتز وحيد من دون تظليل، ويقسم خط متموج مرتعش اللوحة أفقياً إلى مساحة عليا فارغة ومساحة سفلى ملوّنة، وتتغيّر الدرجات اللونية تبعاً للصورة داخل نطاق باستيل دافئ متجاور وقليل التباين يكون فيه ما تحت الخط أعمق بدرجة ويبقى خط الحبر اللون الداكن الوحيد، بما ينقل إحساساً دافئاً وبهجة هادئة. يمتد الخط المتموج أسفل المنتصف بقليل، وتستقر أعلى نقطة فيه على الثلث الأيمن بينما يوازن شكل صغير في اليسار التكوين قطرياً، ويبقى العنصر نقطة ضئيلة داخل فراغ أوسع بكثير من الرسم لا يلامس أي حافة، مع هامش علوي مفتوح متصل وخالٍ تماماً من أي زخارف. وفي أعلى اليمين يوضع عنوان صغير مأخوذ من شيء محدد أو حركة أو مكان في الصورة وبجانبه كلمة إنجليزية قصيرة، وتتوسط أسفل الخط قصيدة قصيرة من سطرين بلا خواطر أو تعليقات، وتُكتب جميع الكلمات بالقلم نفسه الذي رُسمت به اللوحة، مع استعمال الأحرف المبسطة عند الكتابة بالصينية.",
+    "traits": [
+      "أشكال صغيرة ساذجة بخط مرتعش",
+      "خط أفق متموج يقسم اللوحة",
+      "باستيل دافئ فاتح وتلوين جاف",
+      "الحبر الداكن الوحيد مع فراغ واسع",
+      "عنوان وقصيدة من سطرين بالقلم نفسه"
+    ],
+    "good": [
+      "أشخاص أو حيوانات بحركة أو وضع واضح: شخص مع بالون أو يركض مع كلب، أرنب يتثاءب على العشب، أصدقاء يقفزون في حقل",
+      "أشياء يومية ومشروبات ونباتات بشكل عام سهل التمييز: كوب شاي بالحليب مرفوع للسماء، شجرة وحيدة في مرج، ممر حديقة مزهر",
+      "مشاهد خارجية مفتوحة بخط أرض أو أفق لطيف: تلال مشمسة، شاطئ رملي أبيض، مروج وحقول مفتوحة"
+    ],
+    "poor": [
+      "طلبات الملامح الدقيقة أو التظليل الواقعي أو المشهد الممتلئ، إذ يُختزل العنصر إلى شكل خطي ساذج ضئيل بلا تظليل وسط فراغ واسع",
+      "طلبات الأرضيات الداكنة أو الألوان المشبعة القوية أو التباين البارد الحاد، لأن الألوان تبقى في نطاق باستيل دافئ فاتح قليل التباين مع الحبر الداكن الوحيد",
+      "طلبات الخطوط الهندسية المتقنة، أو إضافة زخارف في الفراغ، أو خطوط الطباعة الجاهزة، أو خواطر طويلة"
+    ]
+  }
+}
